@@ -1,14 +1,14 @@
 # Assignments 
 
-	My first three assignments: “Learning About VW Programs”, “Community Portal and Organization Verification”, and “Converting Leads in Salesforce” were extremely helpful for me to get familiarized with both the context of VW and some basics of Salesforce operation. 
+My first three assignments: “Learning About VW Programs”, “Community Portal and Organization Verification”, and “Converting Leads in Salesforce” were extremely helpful for me to get familiarized with both the context of VW and some basics of Salesforce operation. 
 
-	In “Learning About VW Programs”, I researched about each program that VW is involved in, learned about their goals, targeted participants, and staff involved. This provides me the necessary context in working in different programs. 
+In “Learning About VW Programs”, I researched about each program that VW is involved in, learned about their goals, targeted participants, and staff involved. This provides me the necessary context in working in different programs. 
 
-	In “Community Portal and Organization Verification” and “Converting Leads in Salesforce”, I learned the basics of organization verification (which I will specify in “work summary” later) and navigating Salesforce. 
+In “Community Portal and Organization Verification” and “Converting Leads in Salesforce”, I learned the basics of organization verification (which I will specify in “work summary” later) and navigating Salesforce. 
 
 # Trailhead Training
 
-	This is also extremely helpful training for me to learn about Salesforce. Never have used Salesforce before, I really appreciated the detailed explanations and the practices this Trailmix that Michael created provided that is so relevant and comprehensive. After several days of immersive learning in Salesforce, I was excited to poke around on VW’s platform and work on my own data with it. 
+This is also extremely helpful training for me to learn about Salesforce. Never have used Salesforce before, I really appreciated the detailed explanations and the practices this Trailmix that Michael created provided that is so relevant and comprehensive. After several days of immersive learning in Salesforce, I was excited to poke around on VW’s platform and work on my own data with it. 
 
 # Work summary 
 
